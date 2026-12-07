@@ -94,6 +94,23 @@ active project.
   and Firebase. Features include solo puzzles, real-time Race and Co-op multiplayer,
   leaderboards, guided lessons, saved browser progress and selectable themes.
   Live at https://sudokuuuuu-e6684.web.app. It includes informal friend-group humor.
+- Meeting Room (github.com/SergioL22/MeetingRoom): a local desktop app (Electron + Node,
+  no framework) where Claude (via the Claude Code CLI) and OpenAI's Codex (via the Codex CLI)
+  take turns working on a project folder while the user watches and can jump in. One AI
+  leads (plans, assigns, reviews), the other builds and pushes back; each turn ends with a
+  NEXT: handoff or DONE:. Every action, message and code diff streams to the window live
+  (server-sent events), and after each turn the app saves a Git checkpoint so any turn can
+  be undone; files that look sensitive are never committed. Supports teams of 2 to 4 AIs
+  (e.g. two Claude models plus Codex) and a general chat mode. It runs on the user's existing
+  Claude and ChatGPT subscriptions rather than API billing, and saves usage: each AI resumes
+  its own CLI session and gets only new messages, older messages are trimmed, MCP connectors
+  aren't loaded, and meetings pause before a chosen share of the weekly Claude limit.
+  Security: the server listens on 127.0.0.1 only, every request needs a random per-run token
+  and a matching Host header, the page has a strict Content-Security-Policy, and user text
+  reaches the CLIs only on stdin. Meetings are saved in batched atomic writes; offline tests
+  cover the server, saving, prompts, Git checkpoints and output parsing. Much of the app was
+  improved by the two AIs working inside the app itself. No public live demo: it's a desktop
+  app that needs both CLIs installed and signed in.
 - Crypto Price Analyzer: a menu-driven CLI against the CoinGecko API — live prices,
   technical indicators (RSI, MACD, Bollinger Bands, support/resistance, volume spikes),
   a local SQLite-backed portfolio tracker with P&L and backtesting, and price/RSI

@@ -195,6 +195,13 @@ Ask me about his projects, his approach to software and machine learning, or wha
         <p class="project-note">Privacy by design: the export is read and analyzed entirely in the visitor's browser with plain JavaScript, including unzipping. Only streaming-history files are opened, and the page's security policy blocks all network requests, so nothing is ever uploaded. Grew out of SpotifyData, his earlier pandas + Streamlit dashboard for his own export.</p>
         <p class="project-link"><a href="https://sergiol22.github.io/Soundprint/" target="_blank" rel="noopener">Try it live &rarr;</a> <a href="https://github.com/SergioL22/Soundprint" target="_blank" rel="noopener">Explore the code &rarr;</a></p>
       </article>
+      <article class="project tilt" style="--accent:#818cf8">
+        <h3>Meeting Room</h3>
+        <p class="project-role">Claude and Codex pair-programming while you watch</p>
+        <p>A desktop app (Electron + Node) where Claude, through the Claude Code CLI, and OpenAI's Codex CLI take turns working on a project folder: one leads and assigns tasks, the other builds and reviews, and they hand off with a NEXT or DONE line. Every action, message and code diff streams into the window live, the user can jump in at any point, and each turn is saved as a Git checkpoint so any change can be undone. Teams of two to four AIs, plus a general chat mode.</p>
+        <p class="project-note">Built to run on existing subscriptions without API billing: each AI resumes its own session and is sent only what's new, older messages are trimmed, and meetings pause before a weekly usage cap. The local server is locked to 127.0.0.1 with a per-run token, a Host check and a strict security policy, and it's covered by offline tests. Much of it was improved inside the app itself, by the two AIs working together.</p>
+        <p class="project-link"><a href="https://github.com/SergioL22/MeetingRoom" target="_blank" rel="noopener">Explore the code &rarr;</a> <span class="link-hint">Desktop app: runs locally with the Claude Code and Codex CLIs.</span></p>
+      </article>
       <article class="project tilt" style="--accent:#fb923c">
         <h3>Crypto Price Analyzer</h3>
         <p>A menu-driven CLI against the CoinGecko API: live prices, technical indicators (RSI, MACD, Bollinger Bands, support/resistance), a local portfolio tracker with P&amp;L and backtesting, and price/RSI alerts.</p>
