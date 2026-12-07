@@ -115,9 +115,21 @@ active project.
   disease dataset, then serves the winner through a Streamlit app with color-coded
   risk levels and SHAP-based explanations of which clinical features drove each
   prediction.
-- SpotifyData: parses his own exported Spotify streaming history and Wrapped data
-  into a Streamlit dashboard — top artists, listening trends over time, an hour/day
-  listening heatmap, and genre enrichment via the Spotify API with local caching.
+- Soundprint (github.com/SergioL22/Soundprint), live at
+  https://sergiol22.github.io/Soundprint/: a public static web app where anyone drops
+  in their Spotify data export (folder or .zip) and explores their listening history.
+  Shows top artists, songs and albums; month-by-month favorites and music "phases";
+  habits (peak hour, weekday x hour heatmap, sessions); artists discovered over time;
+  obsessions (most plays back to back, song day-streaks); a recap slideshow with a
+  listening character and a shareable summary image drawn on a canvas; and click-through
+  detail views, search and a sortable library. Privacy by design: everything runs in
+  the visitor's browser in plain JavaScript (including a small .zip reader built on the
+  browser's DecompressionStream), only streaming-history files are opened, and a
+  Content-Security-Policy blocks all network requests, so nothing is uploaded. No server,
+  no frameworks. Genres aren't shown because they'd need the Spotify API and a server.
+- SpotifyData: his earlier version for his own export — a pandas + Streamlit dashboard
+  with top artists, listening trends, an hour/day heatmap and genre enrichment via the
+  Spotify API. Soundprint grew out of it.
 - Structured coursework repos from Ed Donner's LLM Engineering and Agentic AI courses.
 
 ## Links
