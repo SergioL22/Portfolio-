@@ -90,6 +90,19 @@ active project.
   refreshes the data snapshot; the server caches and rate-limits SEC requests; about 600
   offline tests. A tested prediction model showed no reliable edge over simple benchmarks
   and is not part of the public app. Do not claim validated predictive accuracy.
+- ChemCore, live at https://chemcore-production-b5ff2b08.up.railway.app: a web app for
+  looking up chemical compounds, aimed at students and curious people rather than
+  chemists. Search by name, PubChem CID, formula, SMILES, InChI or InChIKey, with help for
+  misspelled names; an Explore page has 26 everyday compounds. Compound pages have an
+  interactive 3D model (3Dmol.js) with atom labels, a surface view and distance and angle
+  measuring, plus plain-language explanations of each property. Two compounds can be
+  compared side by side. Stack: Python/FastAPI and RDKit on the server, React, TypeScript
+  and Tailwind in the browser, SQLite for stored results, one Docker container on Railway.
+  Data comes from PubChem; ChemCore adds its own RDKit descriptors and shows both. Every
+  value names its source and is labeled as computed, and missing data is shown as missing.
+  Requests to PubChem are throttled and limited per visitor. More than 300 automated tests,
+  run on GitHub Actions. Built with Claude and Codex, partly inside his Meeting Room app.
+  For learning only: it is not medical or safety advice. The code is in a private repository.
 - Still Sudoku: a casual browser game built for friends using vanilla JavaScript
   and Firebase. Features include solo puzzles, real-time Race and Co-op multiplayer,
   leaderboards, guided lessons, saved browser progress and selectable themes.

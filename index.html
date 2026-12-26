@@ -167,6 +167,13 @@ Ask me about his projects, his approach to software and machine learning, or wha
         <p class="project-note">Covered by about 600 offline tests. A monthly GitHub Action rebuilds the data snapshot, and the server caches and rate-limits every SEC request.</p>
         <p class="project-link"><a href="https://research-desk-demo-tupe.onrender.com/" target="_blank" rel="noopener">Try it live &rarr;</a> <a href="https://github.com/SergioL22/research-desk" target="_blank" rel="noopener">Explore the code &rarr;</a> <span class="link-hint">Free hosting: the demo may take about 30 seconds to wake up.</span></p>
       </article>
+      <article class="project tilt" style="--accent:#22d3ee">
+        <h3>ChemCore</h3>
+        <p class="project-role">Look up everyday chemicals and explore them in 3D</p>
+        <p>A web app that makes chemistry data readable for people who aren't chemists. Search by name, formula or structure code, turn the molecule around in 3D, measure distances and angles between atoms, compare two compounds side by side, and read what each property means in plain language. A FastAPI service gathers the data from PubChem and calculates its own molecular descriptors with RDKit; the front end is React and TypeScript.</p>
+        <p class="project-note">Every value names its source and is marked as computed, and missing data says so instead of showing zero. Results are stored and requests to PubChem are throttled and limited per visitor. It runs as one Docker container and is covered by more than 300 automated tests. Built with Claude and Codex, partly inside Meeting Room.</p>
+        <p class="project-link"><a href="https://chemcore-production-b5ff2b08.up.railway.app" target="_blank" rel="noopener">Try it live &rarr;</a> <span class="link-hint">Free hosting: the first visit may need a moment or a reload to wake it up.</span></p>
+      </article>
       <article class="project tilt" style="--accent:#f472b6">
         <h3>Still Sudoku</h3>
         <p>A browser-based Sudoku game built for friends, with solo puzzles, real-time Race and Co-op modes, leaderboards, and guided lessons. Vanilla JavaScript and Firebase power the game, with saved progress and selectable themes.</p>
