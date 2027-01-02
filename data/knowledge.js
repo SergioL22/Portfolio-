@@ -122,8 +122,12 @@ active project.
   and a matching Host header, the page has a strict Content-Security-Policy, and user text
   reaches the CLIs only on stdin. Meetings are saved in batched atomic writes; offline tests
   cover the server, saving, prompts, Git checkpoints and output parsing. Much of the app was
-  improved by the two AIs working inside the app itself. No public live demo: it's a desktop
-  app that needs both CLIs installed and signed in.
+  improved by the two AIs working inside the app itself. Visitors can watch a replay of a real
+  recorded meeting in the browser at https://sergiol22.github.io/MeetingRoom/ (about a minute,
+  nothing to install): Claude fixes a bill splitter that loses a cent, Codex reviews it and
+  finds two more ways it loses money, Claude fixes them and Codex confirms all 8 tests pass.
+  The replay makes no AI calls. The app itself is a desktop app that needs both CLIs installed
+  and signed in.
 - Crypto Price Analyzer: a menu-driven CLI against the CoinGecko API — live prices,
   technical indicators (RSI, MACD, Bollinger Bands, support/resistance, volume spikes),
   a local SQLite-backed portfolio tracker with P&L and backtesting, and price/RSI
