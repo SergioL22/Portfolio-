@@ -35,10 +35,9 @@ prompt. No other file needs to change when your resume/projects update.
 
 ## Notes
 
-- The rate limiter in `api/chat.js` is in-memory and resets on cold start —
-  it's a soft speed bump against casual abuse, not real protection. If this
-  gets real traffic, consider Vercel's Edge Config or a proper rate-limit
-  service (e.g. Upstash) keyed on IP.
-- `max_tokens` is capped at 500 per reply and history is capped at the last
-  16 messages, both to control API cost.
+- `api/chat.js` limits each visitor to 6 messages a minute and 40 a day, and everyone
+  together to 300 a day. It only answers requests from this site, and caps question
+  length, history and reply length. These counts are in memory, so they reset when
+  Vercel restarts the function. The hard stop on cost is the monthly spend limit in
+  the Anthropic Console: set one.
 - Swap the model string in `api/chat.js` if you want a different Claude model.
